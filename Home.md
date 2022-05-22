@@ -40,6 +40,37 @@ Il repository è suddiviso in 7 branch: il branch main/master, nel quale verrann
 1. Profilo utente (SamueleTrainotti): codice relativo la pagina di visualizzazione del profilo dell’utente (User story 6);
 1. Storico prenotazioni (michelezucchelli):  codice relativo la pagina di visualizzazione dello storico delle prenotazioni del singolo utente (User story 7)
 
+### Definizione di Done: 
+* Avere un sistema di autenticazione e di creazione dell’account funzionante
+* Permettere la creazione e la cancellazione di prenotazioni da parte dell’utente
+* Fornire adeguate interfacce API 
+* Il codice è stato adeguatamente testato
+* Il codice è adeguatamente commentato
+* Fornire la documentazione del progetto
 
 
 ## Sezione Sprint #1:
+
+### Goal
+Gli obiettivi principali del primo sprint sono:
+* Creare la repository git e renderla remota su gitHub, condivisa tra i membri del progetto
+* Iniziare lo sviluppo dell'applicazione, creando una base per quello che sarà lo sviluppo completo nello sprint finale
+* Ripartire il lavoro tra i componenti del gruppo, ognuno dei quali contribuirà all’aggiornamento della repository tramite commitments
+* Creare la documentazione 
+* Effettuare i primi test sul codice sviluppato
+
+### Sprint planning: 
+
+### Test cases: 
+link da inserire
+
+### Sprint review: 
+
+### Product backlog refinement:
+
+### Sprint retrospective: 
+Durante lo sprint, il team è riuscito a cooperare, scambiarsi opinioni e aiutarsi a vicenda durante i meetings svolti, discutendo i lavori svolti singolarmente dai membri del gruppo, soprattutto grazie alla buona gestione della ripartizione dei lavori e all’organizzazione dei meetings e alle strategie di branching del progetto.
+Riuscendo così a raggiungere così gli obiettivi precedentemente stabiliti e creando una buona base per quello che sarà lo sprint successivo.
+
+
+
