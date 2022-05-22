@@ -40,6 +40,9 @@ Il repository è suddiviso in 7 branch: il branch main/master, nel quale verrann
 1. Profilo utente (SamueleTrainotti): codice relativo la pagina di visualizzazione del profilo dell’utente (User story 6);
 1. Storico prenotazioni (michelezucchelli):  codice relativo la pagina di visualizzazione dello storico delle prenotazioni del singolo utente (User story 7)
 
+### Product backlog
+link da inserire
+
 ### Definizione di Done: 
 * Avere un sistema di autenticazione e di creazione dell’account funzionante
 * Permettere la creazione e la cancellazione di prenotazioni da parte dell’utente
