@@ -42,7 +42,19 @@ Il repository è suddiviso in 7 branch: il branch main/master, nel quale verrann
 
 ### Product backlog
 https://docs.google.com/spreadsheets/d/1tB4FdPGhCA9OToDhxVgSuypMYsd8dEjFdWlIK1OTCP4/
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-04cb2c3a-7fff-f24a-8108-24a8271e7bd9"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+Member | Login | Registrazione | Cal Utente | Cal meccanico | Profilo meccanico | Profilo utente | Storico prenotazioni
+-- | -- | -- | -- | -- | -- | -- | --
+209683 | X | X |   |   |   | X |  
+208977 |   |   | X |   | X |   |  
+209397 |   |   |   | X |   |   | X
+
+</div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Poppins,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 ### Definizione di Done: 
 * Avere un sistema di autenticazione e di creazione dell’account funzionante
 * Permettere la creazione e la cancellazione di prenotazioni da parte dell’utente
@@ -99,6 +111,20 @@ Il team ha analizzato nuovamente il product backlog, ridefinendo alcuni aspetti,
 ### Sprint retrospective: 
 Durante lo sprint, il team è riuscito a cooperare, scambiarsi opinioni e aiutarsi a vicenda durante i meetings svolti, discutendo i lavori svolti singolarmente dai membri del gruppo, soprattutto grazie alla buona gestione della ripartizione dei lavori e all’organizzazione dei meetings e alle strategie di branching del progetto.
 Riuscendo così a raggiungere così gli obiettivi precedentemente stabiliti e creando una buona base per quello che sarà lo sprint successivo.
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a1939905-7fff-04c7-4bee-f0f8b4b8d66e"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+ASPETTI POSITIVI | ASPETTI NEGATIVI | SOLUZIONI
+-- | -- | --
+Ripartizione dei tasks per ogni membro |   |  
+Gestione della repository git |   |  
+  | Impiegato molto tempo per imparare i nuovi strumenti | Integrare dalle slide, anche informazioni raccolte dal web
+Collaborazione di tutto il team |   |  
+Imparate nuove competenze |   |  
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
 
 
