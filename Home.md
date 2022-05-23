@@ -63,14 +63,38 @@ Gli obiettivi principali del primo sprint sono:
 * Effettuare i primi test sul codice sviluppato
 
 ### Sprint planning: 
+Il team ha pianificato i meeting per i giorni successivi, ha assegnato le parti e i ruoli, ed ha compilato il seguente documento
 https://docs.google.com/spreadsheets/d/1bCOJizk6q2gFjz_hiUIBZWgxrhlkUtDgFX2FD8Ub9eU/
 
 ### Test cases: 
 https://docs.google.com/spreadsheets/d/1fImK8UhUtimou9DObeRLy8ySwZfU7dPxKbQNFWX13R4/
 
 ### Sprint review: 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-002e30e2-7fff-cf1f-1220-f34494231f7a"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Data | Commento | Problematiche riscontrate
+-- | -- | --
+12/05 |   |  
+13/05 |   |  
+14/05 |   |  
+15/05 | Assegnazione tasks ai membri del gruppoCreazione repository GIT e impostazione della documentazioneConfronto sull’impostazione del progetto e inizio sviluppo design API | Difficoltà nei primi tentativi di branching e merging
+16/05 | Discussione sul metodo REST e possibile implementazione nel progettoDiscussione sulla prima prova di UI |  
+17/05 | Aggiornamenti sull’implementazione API |  
+18/05 | Fine base implementazione APIAssegnamento prossimi tasks al gruppo |  
+19/05 | Discussione sulla fine della prima implementazione API REST | Controllo generale del lavoro svolto fino’ora
+20/05 |   |  
+21/05 | Aggiornamenti sullo sviluppo backend e frontendCollegamento database MongoDB |  
+22/05 | Fine della prima versione dell’applicazioneDiscussione sui vari testcases |  
+23/05 | Fine documentazioneRevisione generale del progetto |  
+
+</div><br /><br /></b><!--EndFragment-->
+</body>
+</html>
 
 ### Product backlog refinement:
+Il team ha analizzato nuovamente il product backlog, ridefinendo alcuni aspetti, principalmente relativi il campo Estimate.
 
 ### Sprint retrospective: 
 Durante lo sprint, il team è riuscito a cooperare, scambiarsi opinioni e aiutarsi a vicenda durante i meetings svolti, discutendo i lavori svolti singolarmente dai membri del gruppo, soprattutto grazie alla buona gestione della ripartizione dei lavori e all’organizzazione dei meetings e alle strategie di branching del progetto.
