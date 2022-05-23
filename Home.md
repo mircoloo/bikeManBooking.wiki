@@ -55,6 +55,7 @@ Member | Login | Registrazione | Cal Utente | Cal meccanico | Profilo meccanico 
 </div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Poppins,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
+
 ### Definizione di Done: 
 * Avere un sistema di autenticazione e di creazione dell’account funzionante
 * Permettere la creazione e la cancellazione di prenotazioni da parte dell’utente
