@@ -41,7 +41,7 @@ Il repository è suddiviso in 7 branch: il branch main/master, nel quale verrann
 1. Storico prenotazioni (michelezucchelli):  codice relativo la pagina di visualizzazione dello storico delle prenotazioni del singolo utente (User story 7)
 
 ### Product backlog
-link da inserire
+https://docs.google.com/spreadsheets/d/1tB4FdPGhCA9OToDhxVgSuypMYsd8dEjFdWlIK1OTCP4/
 
 ### Definizione di Done: 
 * Avere un sistema di autenticazione e di creazione dell’account funzionante
@@ -63,9 +63,10 @@ Gli obiettivi principali del primo sprint sono:
 * Effettuare i primi test sul codice sviluppato
 
 ### Sprint planning: 
+https://docs.google.com/spreadsheets/d/1bCOJizk6q2gFjz_hiUIBZWgxrhlkUtDgFX2FD8Ub9eU/
 
 ### Test cases: 
-link da inserire
+https://docs.google.com/spreadsheets/d/1fImK8UhUtimou9DObeRLy8ySwZfU7dPxKbQNFWX13R4/
 
 ### Sprint review: 
 
