@@ -91,8 +91,8 @@ Data | Commento | Problematiche riscontrate
 -- | -- | --
 12/05 |   |  
 13/05 |   |  
-14/05 |   |  
-15/05 | Assegnazione tasks ai membri del gruppoCreazione repository GIT e impostazione della documentazioneConfronto sull’impostazione del progetto e inizio sviluppo design API | Difficoltà nei primi tentativi di branching e merging
+14/05 | Assegnazione tasks ai membri del gruppoCreazione repository GIT e impostazione della documentazione |  
+15/05 | Confronto sull’impostazione del progetto e inizio sviluppo design API | Difficoltà nei primi tentativi di branching e merging
 16/05 | Discussione sul metodo REST e possibile implementazione nel progettoDiscussione sulla prima prova di UI |  
 17/05 | Aggiornamenti sull’implementazione API |  
 18/05 | Fine base implementazione APIAssegnamento prossimi tasks al gruppo |  
