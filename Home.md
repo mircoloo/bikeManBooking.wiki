@@ -129,3 +129,21 @@ Imparate nuove competenze |   |  
 </html>
 
 
+## Sezione Sprint #2:
+
+### Goal
+
+### Sprint planning: 
+
+### Test cases: 
+
+### Sprint review: 
+
+
+### Product backlog refinement:
+
+### Sprint retrospective: 
+
+ASPETTI POSITIVI | ASPETTI NEGATIVI | SOLUZIONI
+
+
