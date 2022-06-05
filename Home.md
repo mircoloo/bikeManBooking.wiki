@@ -132,18 +132,22 @@ Imparate nuove competenze |   |  
 ## Sezione Sprint #2:
 
 ### Goal
+Gli obiettivi principali del secondo sprint sono:
+* Continuare lo sviluppo dell’applicazione web iniziata nello sprint #1
+* Sviluppare i casi di test per l’applicazione web
+* Aggiornare la documentazione
+* Valutare eventuali modifiche e ridefinizioni degli aspetti principali del progetto
 
 ### Sprint planning: 
+Il team ha continuato ad utilizzare la strategia adottata per il primo sprint.
+ 
+Sprint backlog: [link]
 
 ### Test cases: 
+[link]
 
 ### Sprint review: 
-
 
 ### Product backlog refinement:
 
 ### Sprint retrospective: 
-
-ASPETTI POSITIVI | ASPETTI NEGATIVI | SOLUZIONI
-
-
