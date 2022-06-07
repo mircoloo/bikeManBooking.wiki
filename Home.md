@@ -194,6 +194,7 @@ Imparate nuove competenze |   |  
 ![diagram_infrastr](https://user-images.githubusercontent.com/100757606/172472590-f57b4b0a-c965-4a61-baf6-3605f58594c1.PNG)
 
 ### CI/CD:
+[![Build Status](https://app.travis-ci.com/mircoloo/bikeManBooking.svg?branch=main)](https://app.travis-ci.com/mircoloo/bikeManBooking)
 
 
 ### Stack tecnologico utilizzato:
