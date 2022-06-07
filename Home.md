@@ -173,6 +173,7 @@ Data | Commento | Problematiche riscontrate
 </div><br /><br /></b><!--EndFragment-->
 </body>
 </html>
+
 ### Product backlog refinement:
 Il team ha rivalutato difficoltà e tempo della parte dei casi di test
 
