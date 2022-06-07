@@ -165,7 +165,7 @@ Data | Commento | Problematiche riscontrate
 01/06 | Discussione e analisi sui casi di test.  | Difficoltà nell'implementazione dei casi di test |   
 02/06 | |  
 03/06 | Discussione e analisi sui casi di test. |  
-04/06 | Revisione del lavoro svolto. |  
+04/06 | Revisione del lavoro svolto. | Problematica delete prenotazione. Cercando anche online, si è scelto di usare post  |
 05/06 | Discussione strategie di merging. |  
 06/06 | Revisione del lavoro svolto. |  
 07/06 | Revisione del lavoro svolto. |  
