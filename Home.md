@@ -222,3 +222,9 @@ Moduli npm:
 * session
 
 ### Conclusioni
+
+Questo progetto ci ha permesso di:
+
+* Imparare metodologie agili per lavorare in team
+* Entrare nel vivo dello sviluppo di un software articolato
+* Acquisire nuove competenze tecniche
