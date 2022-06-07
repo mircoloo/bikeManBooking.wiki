@@ -16,7 +16,7 @@ L’idea del progetto è quella di offrire un servizio online di prenotazione de
 
 * Apiary: https://app.apiary.io/easybikemaintancebooking/editor
 
-* Heroku: da definire
+* Heroku: https://bike-man-booking.herokuapp.com/
 
 
 ## Sezione generale:
@@ -140,17 +140,49 @@ Gli obiettivi principali del secondo sprint sono:
 
 ### Sprint planning: 
 Il team ha continuato ad utilizzare la strategia adottata per il primo sprint.
- 
-Sprint backlog: [link]
+
+https://docs.google.com/spreadsheets/d/1bCOJizk6q2gFjz_hiUIBZWgxrhlkUtDgFX2FD8Ub9eU/
 
 ### Test cases: 
-[link]
+
+https://docs.google.com/spreadsheets/d/1fImK8UhUtimou9DObeRLy8ySwZfU7dPxKbQNFWX13R4/
 
 ### Sprint review: 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-002e30e2-7fff-cf1f-1220-f34494231f7a"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+Data | Commento | Problematiche riscontrate
+-- | -- | --
+24/05 | Organizzazione e pianificazione del lavoro da svolgere nei giorni futuri: casi di test, merging dei branch, documentazione ed eventuale ridefinizione di alcuni aspetti dell'applicazione . |  
+25/05 | Analisi e confronto su quanto sviluppato individualmente.|  
+26/05 | |  
+27/05 | Analisi e confronto su quanto sviluppato individualmente, riepilogo e pianificazione del lavoro da svolgere nei giorni futuri. |
+28/05 |  |  
+29/05 | Discussione e analisi sui casi di test.  | Difficoltà nell'implementazione dei casi di test | 
+30/05 | |
+31/05 | Discussione e analisi sui casi di test.  | Difficoltà nell'implementazione dei casi di test | 
+01/06 | Discussione e analisi sui casi di test.  | Difficoltà nell'implementazione dei casi di test |   
+02/06 | |  
+03/06 | Discussione e analisi sui casi di test. |  
+04/06 | Revisione del lavoro svolto. |  
+05/06 | Discussione strategie di merging. |  
+06/06 | Revisione del lavoro svolto. |  
+07/06 | Revisione del lavoro svolto. |  
+
+</div><br /><br /></b><!--EndFragment-->
+</body>
+</html>
 ### Product backlog refinement:
+Il team ha rivalutato difficoltà e tempo della parte dei casi di test
 
 ### Sprint retrospective: 
 
-## Heroku Link:
-https://bike-man-booking.herokuapp.com/
+Come per lo scorso sprint, il team è riuscito a cooperare, scambiarsi opinioni e aiutarsi a vicenda durante i meetings svolti, discutendo i lavori svolti singolarmente dai membri del gruppo, soprattutto grazie alla buona gestione della ripartizione dei lavori e all’organizzazione dei meetings e alle strategie di branching del progetto. La problematica principale è stata il tempo: tra tirocini, altri progetti e preparazione agli esami è stato complicato coordinarsi e trovare il tempo per i meeting.
+
+ASPETTI POSITIVI | ASPETTI NEGATIVI | SOLUZIONI
+-- | -- | --
+Buona organizzazione e suddivisione/ripartizione del carico di lavoro |   |  
+Cooperazione e collaborazione all'interno del team |   |  
+  | Difficoltà nel trovare orari adatti a tutti per i meeting a causa di altri impegni universitari | 
+Imparate nuove competenze |   |  
