@@ -187,3 +187,28 @@ Buona organizzazione e suddivisione/ripartizione del carico di lavoro |   |  
 Cooperazione e collaborazione all'interno del team |   |  
   | Difficoltà nel trovare orari adatti a tutti per i meeting a causa di altri impegni universitari | 
 Imparate nuove competenze |   |  
+
+## Sezione finale
+
+### Diagramma infrastrutturale del deploy finale:
+
+### CI/CD:
+
+### Stack tecnologico utilizzato:
+
+Moduli npm:
+* bcrypt
+* bcryptjs
+* body-parser
+* connect-mongodb-session
+* cookie-parser
+* ejs
+* express-ejs-layouts
+* express-session
+* jsonwebtoken
+* mongoose
+* semver
+* dotenv
+* session
+
+### Conclusioni
