@@ -205,6 +205,14 @@ Linguaggi usati:
 * CSS
 * Javascript
 
+Framework e strumenti:
+
+* Node js
+* Npm
+* Mongodb
+* ejs
+* Heroku
+* Travis
 
 Moduli npm:
 * bcrypt
