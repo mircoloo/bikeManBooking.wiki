@@ -196,6 +196,13 @@ Imparate nuove competenze |   |  
 
 ### Stack tecnologico utilizzato:
 
+Linguaggi usati:
+
+* HTML5 
+* CSS
+* Javascript
+
+
 Moduli npm:
 * bcrypt
 * bcryptjs
